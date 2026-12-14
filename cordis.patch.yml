@@ -1,0 +1,18 @@
+# Keep one agent preset ("custom") in step with the live "standard" preset.
+#
+# The row below is a Host plugin: it copies the current standard preset's
+# plugin list at startup and replaces only the persona prompt with a prompt
+# variable. Upstream additions/removals (new tools, renamed plugins, removed
+# prompt variables) therefore reach the custom preset without a local copy of
+# the list.
+- insert:
+    - id: custom-preset-from-standard
+      name: 'dsh-custom-preset'
+      config:
+        presetId: custom
+        name: 自定义模式
+        description: 与标准模式完全一致，只有预设提示词由 prompt.md 提供——编辑 ~/.dsh/.agent-presets/custom/prompt.md。
+        order: 5
+        sourcePreset: standard
+        promptVariablePlugin: 'dsh-custom-preset/prompt-variable'
+        promptFile: !!js process.getBuiltinModule('node:path').join(process.env.DSH_HOME ?? process.getBuiltinModule('node:path').join(process.env.USERPROFILE ?? process.env.HOME ?? '', '.dsh'), '.agent-presets', 'custom', 'prompt.md')

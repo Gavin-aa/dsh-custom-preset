@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Custom preset",
+    "description": "Derives the custom agent preset from the live standard preset at startup and swaps only its persona prompt for your own prompt.md, so upstream tool and plugin changes reach it without a frozen copy.",
+    "detail": "README.md"
+  }
+}

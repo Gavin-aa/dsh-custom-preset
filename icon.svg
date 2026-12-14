@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Custom preset">
+  <rect width="32" height="32" rx="8" fill="#231b30"/>
+  <!-- A document with a pen: the standard preset with your own prompt. -->
+  <path d="M9 6h9l5 5v15H9z" fill="none" stroke="#c9a2ff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M18 6v5h5" fill="none" stroke="#c9a2ff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M12 16h8M12 20h5" stroke="#8f7bb8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="23.5" cy="22.5" r="2.5" fill="#ffd66b"/>
+</svg>
