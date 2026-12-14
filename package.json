@@ -4,7 +4,6 @@
   "engines": {
     "dsh": ">=0.3.0-rc.1 <0.4.0-0"
   },
-  "private": true,
   "type": "module",
   "description": "Derive the custom agent preset from the live standard preset at startup, replacing only the persona prompt.",
   "main": "./lib/index.js",
@@ -31,5 +30,8 @@
     "url": "https://github.com/Gavin-aa/dsh-custom-preset.git"
   },
   "homepage": "https://github.com/Gavin-aa/dsh-custom-preset#readme",
-  "license": "MIT"
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Gavin-aa/dsh-custom-preset/issues"
+  }
 }
